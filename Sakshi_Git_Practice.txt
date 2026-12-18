@@ -5,3 +5,6 @@ Created a feature branch.
 Created a new file.
 Learned Git staging and committing.
 Practiced pushing changes to GitHub.
+Modified an existing file.
+Created another commit.
+Learned how Git maintains commit history.
