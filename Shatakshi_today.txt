@@ -1,3 +1,5 @@
 Hello this side Shatakshi, Ready to learn git hub
 
-Making some chnages in my file for understanding the git commands
+I am Shatakshi.
+I am practising Git branch management.
+I am contributing to the team repository.
